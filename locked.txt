@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+05adfc69c5e91a220921de8d05cfcab1508161f4c2649fc6bbee5e41f5368877  Theorems/EqualIncirclesTheorem/A.lean
+133a1427d0fa526ff10d7c024a2dab6831af4f97a5ab04e9d0210eea8ba28ed6  Theorems/EqualIncirclesTheorem/B.lean
+dd610469c7b5690f0630a2ab05558ccb9fadf73f80534335ad81f6f2db14555c  Theorems/EqualIncirclesTheorem/Equiv.lean
