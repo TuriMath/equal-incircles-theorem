@@ -2,3 +2,4 @@
 import Theorems.EqualIncirclesTheorem.A
 import Theorems.EqualIncirclesTheorem.B
 import Theorems.EqualIncirclesTheorem.Equiv
+import Theorems.EqualIncirclesTheorem.Proof

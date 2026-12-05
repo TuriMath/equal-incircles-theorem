@@ -1,0 +1,14 @@
+{
+  "slug": "EqualIncirclesTheorem",
+  "issue": "TuriMath/equal-incircles-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, Equal incircles theorem (Japanese sangaku); Tabov, Math. Mag. 63 (1989) 92-94",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Affine.Simplex.inradius_eq_abs_inv_sum", "Affine.Triangle.volume_eq_height_mul", "Affine.Triangle.volume_sq_eq_mul_sub_mul_sub_mul_sub", "Real.sqrt_mul", "Real.sq_sqrt"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved in the coordinate statement B, then transported to A by the equivalence. With sigma = signed position along the line over the distance H and u = sigma + sqrt(1+sigma^2) (= e^theta), the inradius of O P_x P_y is H*(1 - u_x/u_y)/2. Equal adjacent inradii make every adjacent ratio u_i/u_(i+1) equal to rho, so u_i/u_(i+k) = rho^k, independent of i. No hyperbolic functions needed. Hard part of the A<->B stage was identifying Mathlib's inradius with |cross|/perimeter; nothing failed in the prove stage."
+}
